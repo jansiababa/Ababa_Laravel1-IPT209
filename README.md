@@ -17,7 +17,7 @@
 </div>
 
 <p>
-  <img src="https://img.shields.io/badge/Developer-Jay_Ric_G._Lecciones-white?style=flat&logo=github&logoColor=181717&labelColor=f5f8fa&color=e1e8ed" />
+  <img src="https://img.shields.io/badge/Developer-Jansi_Ababa-white?style=flat&logo=github&logoColor=181717&labelColor=f5f8fa&color=e1e8ed" />
   <img src="https://img.shields.io/badge/Course-BSIT_2D-white?style=flat&logo=googleclassroom&logoColor=5f6368&labelColor=f5f8fa&color=e1e8ed" />
 </p>
 
@@ -39,7 +39,7 @@
     </tr>
     <tr>
       <td style="padding: 15px; border-bottom: 1px solid #e1e8ed; color: #1a1a1a;"><strong>Lead Developer</strong></td>
-      <td style="padding: 15px; border-bottom: 1px solid #e1e8ed; color: #1a1a1a;">Jay Ric Lecciones</td>
+      <td style="padding: 15px; border-bottom: 1px solid #e1e8ed; color: #1a1a1a;">Jansi Ababa</td>
     </tr>
     <tr>
       <td style="padding: 15px; color: #1a1a1a;"><strong>Core Framework</strong></td>
@@ -146,16 +146,9 @@
 
 <div align="center">
 
-### 🤝 Professional Connection
-<a href="mailto:ronbell.abarquez@cit.edu">
-  <img src="https://img.shields.io/badge/Corporate_Email-D14836?style=flat&logo=gmail&logoColor=white&labelColor=c33" />
-</a>
-
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1a1a1a&height=80&section=footer" width="100%" />
 
 **© 2026 Jansi Ababa**  
 *Enterprise Scholarship Management Solution*
 
-</div>    
+</div>
